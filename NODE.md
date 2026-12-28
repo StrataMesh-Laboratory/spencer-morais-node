@@ -1,12 +1,12 @@
-# Node identity — FOG-NODE-PT-CM-001
+# Node identity — FOG-NODE-PT-SM-001
 
 ## Card
 
 | Field | Value |
 |-------|--------|
-| node_id | `FOG-NODE-PT-CM-001` |
-| name | Spencer-Morais Node |
-| name_pt | Spencer-Morais Node |
+| node_id | `FOG-NODE-PT-SM-001` |
+| name | Spencer-Morais Node (SMN) |
+| name_pt | Nó de Névoa Spencer-Morais |
 | operator | André Manuel Calhegas Morais |
 | location.label | Lisbon, Portugal |
 | location.locality_pt | Lisboa, Portugal |
