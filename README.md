@@ -5,15 +5,15 @@ Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh
 | Field | Value |
 |-------|--------|
 | **Node ID** | `FOG-NODE-PT-SM-001` |
-| **Name** | Spencer-Morais / Nó de Névoa Spencer-Morais |
+| **Name** | Spencer-Morais Node (SMN) / Nó de Névoa Spencer-Morais |
 | **Locality** | Lisboa, Portugal (~38.7169, −9.1427) |
 | **Operator** | André Manuel Calhegas Morais · [AMCM ENI](https://github.com/amcmorais/amcm-eni) |
 | **Laboratory** | [StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | **Protocol core** | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
-| **Portal** | https://spencer-morais.pt/ |
-| **ENI** | https://eni.spencer-morais.pt/ |
-| **Status JSON** | https://status.spencer-morais.pt/status |
-| **Status live** | https://status.spencer-morais.pt/live |
+| **Portal** | https://node.spencer-morais.pt/ |
+| **ENI** | https://eni.calhegasmorais.pt/ |
+| **Status JSON** | https://node.spencer-morais.pt/status/status |
+| **Status live** | https://node.spencer-morais.pt/status/live |
 
 ## What this repository is
 
@@ -40,4 +40,4 @@ This node runs **laboratory** infrastructure (`lab: true`). Not production mainn
 
 - Forum: https://stratamesh.discourse.group
 - Lab org: https://github.com/StrataMesh-Laboratory
-- Contact: geral@eni.spencer-morais.pt
+- Contact: geral@eni.calhegasmorais.pt

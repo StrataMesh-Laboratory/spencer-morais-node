@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|--------|
 | node_id | `FOG-NODE-PT-SM-001` |
-| name | Spencer-Morais |
+| name | Spencer-Morais Node (SMN) |
 | name_pt | Nó de Névoa Spencer-Morais |
 | operator | André Manuel Calhegas Morais |
 | location.label | Lisbon, Portugal |
@@ -15,7 +15,7 @@
 ## Live pulse (authoritative at runtime)
 
 ```text
-GET https://status.spencer-morais.pt/status
+GET https://node.spencer-morais.pt/status/status
 ```
 
 Typical fields: `version`, `phase`, `upstream.*`, `monetary`, `versions`, `links`.

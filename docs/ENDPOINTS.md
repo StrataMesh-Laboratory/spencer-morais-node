@@ -2,12 +2,12 @@
 
 | Surface | URL |
 |---------|-----|
-| Site (PT) | https://spencer-morais.pt/ |
-| Site (EN) | https://spencer-morais.pt/en |
-| Portal / dashboard | https://spencer-morais.pt/dashboard |
-| ENI | https://eni.spencer-morais.pt/ |
-| Status JSON | https://status.spencer-morais.pt/status |
-| Status live UI | https://status.spencer-morais.pt/live |
+| Site (PT) | https://node.spencer-morais.pt/ |
+| Site (EN) | https://node.spencer-morais.pt/en |
+| Portal / dashboard | https://node.spencer-morais.pt/dashboard |
+| ENI | https://eni.calhegasmorais.pt/ |
+| Status JSON | https://node.spencer-morais.pt/status/status |
+| Status live UI | https://node.spencer-morais.pt/status/live |
 | Token monetary | https://stratamesh-token.stratamesh.workers.dev/monetary |
 
 ## Guided code / registry links

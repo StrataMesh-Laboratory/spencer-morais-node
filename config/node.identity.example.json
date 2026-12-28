@@ -1,6 +1,6 @@
 {
-  "node_id": "FOG-NODE-PT-SM-001",
-  "name": "Spencer-Morais",
+  "node_id": "FOG-NODE-PT-CM-001",
+  "name": "Spencer-Morais Node",
   "name_pt": "Nó de Névoa Spencer-Morais",
   "operator": "André Manuel Calhegas Morais",
   "operator_entity": "AMCM ENI",
@@ -12,10 +12,10 @@
     "locality_pt": "Lisboa, Portugal"
   },
   "links": {
-    "site": "https://spencer-morais.pt/",
-    "portal": "https://spencer-morais.pt/dashboard",
-    "status": "https://status.spencer-morais.pt/status",
-    "eni": "https://eni.spencer-morais.pt/",
+    "site": "https://node.spencer-morais.pt/",
+    "portal": "https://calhegasmorais.pt/dashboard",
+    "status": "https://status.calhegasmorais.pt/status",
+    "eni": "https://eni.calhegasmorais.pt/",
     "repo": "https://github.com/StrataMesh-Laboratory/stratamesh-core",
     "laboratory": "https://github.com/StrataMesh-Laboratory",
     "node_registry": "https://github.com/StrataMesh-Laboratory/spencer-morais-node",
