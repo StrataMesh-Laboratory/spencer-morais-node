@@ -1,5 +1,7 @@
 # Treasury model — NODE_WALLET
 
+**SCA** (PT-PT: **Ser Computacional Autónomo**) / **ACB** (EN-GB: **Autonomous Computational Being**) is one computational Subject class, not a Smart Contract Account or a wallet. A Subject may hold its own account or wallet, distinct from Fog treasury. [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md).
+
 ## Rule
 
 The Fog Node holds a **treasury wallet** (`NODE_WALLET`).  
