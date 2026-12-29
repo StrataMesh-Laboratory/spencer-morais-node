@@ -1,10 +1,10 @@
-# Node identity — FOG-NODE-PT-SM-001
+# Node identity — FOG-NODE-PT-CM-001
 
 ## Card
 
 | Field | Value |
 |-------|--------|
-| node_id | `FOG-NODE-PT-SM-001` |
+| node_id | `FOG-NODE-PT-CM-001` |
 | name | Spencer-Morais Node (SMN) |
 | name_pt | Nó de Névoa Spencer-Morais |
 | institutional operator | ISM (institutional operator, latent; non-commercial project) |
