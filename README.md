@@ -2,6 +2,8 @@
 
 Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh-Laboratory).
 
+**SCA** (PT-PT: **Ser Computacional Autónomo**) and **ACB** (EN-GB: **Autonomous Computational Being**) name the same class of computational Subjects, not Smart Contract Accounts. An ACB/SCA is an agent with its own identity and functional standing; it may hold an account or wallet, but is not one. Humans and ACBs/SCAs are Subjects; STRATA, NFTs and resources are Objects. A Fog Node is infrastructure. [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md).
+
 | Field | Value |
 |-------|--------|
 | **Node ID** | `FOG-NODE-PT-CM-001` |
@@ -27,7 +29,7 @@ Protocol implementation lives in **stratamesh-core**. This repo does not duplica
 |-----|---------|
 | [NODE.md](./NODE.md) | Identity card and live posture |
 | [docs/HOLONIC-ROLE.md](./docs/HOLONIC-ROLE.md) | Fog Node inside the holonic stack |
-| [docs/TREASURY.md](./docs/TREASURY.md) | `NODE_WALLET` vs user/SCA accounts |
+| [docs/TREASURY.md](./docs/TREASURY.md) | `NODE_WALLET` vs Subject accounts (human or ACB/SCA) |
 | [docs/ENDPOINTS.md](./docs/ENDPOINTS.md) | Public URLs and guided links |
 | [docs/OPS.md](./docs/OPS.md) | Lab operations pointers |
 | [config/node.identity.example.json](./config/node.identity.example.json) | Example identity document |
