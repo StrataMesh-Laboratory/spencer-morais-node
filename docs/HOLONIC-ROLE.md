@@ -2,7 +2,7 @@
 
 ```
 TRD StrataMesh
-  └ Fog Node (FOG-NODE-PT-SM-001)     ← this node
+  └ Fog Node (FOG-NODE-PT-CM-001)     ← this node
       └ SO Metaverso
           └ Domínio Virtual
               └ Mundo Aberto
