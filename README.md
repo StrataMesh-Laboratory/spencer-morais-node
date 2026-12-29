@@ -2,7 +2,9 @@
 
 Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh-Laboratory).
 
-**SCA** (PT-PT: **Ser Computacional Autónomo**) and **ACB** (EN-GB: **Autonomous Computational Being**) name the same class of computational Subjects: agents with their own identity, volition and functional standing. Accounts represent Subject identity; wallets account for their balances. Humans and ACBs/SCAs are Subjects; STRATA, NFTs and resources are Objects. A Fog Node is infrastructure. [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md).
+The node is a reference implementation of the laboratory's distributed-ledger infrastructure, situated at the Fog layer of the holonic architecture. It provides public technical documentation, service status and a reference point for Fog/Edge resource coordination and the STRATA economy.
+
+[Glossary (PT/EN)](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md) · [Vocabulary data (JSON)](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.json).
 
 | Field | Value |
 |-------|--------|
@@ -20,6 +22,8 @@ Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh
 ## What this repository is
 
 Registry and operational description of the **reference node** — identity, holonic role, treasury model, public endpoints, and lab ops pointers.
+
+The subject–object economy distinguishes human Subjects and autonomous computational beings (ACBs; Portuguese: SCA, *Ser Computacional Autónomo*) with identity, volition and functional standing from Objects such as STRATA, NFTs and resources. Accounts represent Subject identity; wallets account for balances. The node belongs to the infrastructure layer.
 
 Protocol implementation lives in **stratamesh-core**. This repo does not duplicate the full worker tree.
 
@@ -41,7 +45,7 @@ This node runs **laboratory** infrastructure (`lab: true`). Not production mainn
 ## Community
 
 - Public technical questions: [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues); design discussion: [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions).
-- Retired discussion archive: the former forum is historical only; it is not a current registration, contact or authority channel.
+- Historical discussion records belong to the retired archive; current public channels are listed here.
 - Lab org: https://github.com/StrataMesh-Laboratory
 - Public contact: Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218)
-- Non-commercial laboratory; no payment solicitation or legal person represented by ISM.
+- ISM is the latent institutional operator designation of the non-commercial laboratory. This designation identifies the institutional role; legal personality and financial solicitation are outside its scope.
