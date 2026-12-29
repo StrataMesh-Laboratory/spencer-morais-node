@@ -4,7 +4,7 @@ Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh
 
 | Field | Value |
 |-------|--------|
-| **Node ID** | `FOG-NODE-PT-SM-001` |
+| **Node ID** | `FOG-NODE-PT-CM-001` |
 | **Name** | Spencer-Morais Node (SMN) / Nó de Névoa Spencer-Morais |
 | **Locality** | Lisboa, Portugal (~38.7169, −9.1427) |
 | **Institutional operator** | ISM (institutional operator, latent; non-commercial project) |
