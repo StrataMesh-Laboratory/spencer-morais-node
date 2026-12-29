@@ -2,8 +2,8 @@
   "node_id": "FOG-NODE-PT-CM-001",
   "name": "Spencer-Morais Node",
   "name_pt": "Nó de Névoa Spencer-Morais",
-  "operator": "André Manuel Calhegas Morais",
-  "operator_entity": "AMCM ENI",
+  "operator": "ISM",
+  "operator_entity": null,
   "lab": true,
   "location": {
     "lat": 38.7169,
@@ -13,13 +13,12 @@
   },
   "links": {
     "site": "https://node.spencer-morais.pt/",
-    "portal": "https://calhegasmorais.pt/dashboard",
-    "status": "https://status.calhegasmorais.pt/status",
-    "eni": "https://eni.calhegasmorais.pt/",
+    "portal": "https://node.spencer-morais.pt/dashboard/",
+    "status": "https://node.spencer-morais.pt/status/",
     "repo": "https://github.com/StrataMesh-Laboratory/stratamesh-core",
     "laboratory": "https://github.com/StrataMesh-Laboratory",
     "node_registry": "https://github.com/StrataMesh-Laboratory/spencer-morais-node",
-    "operator_registry": "https://github.com/amcmorais/amcm-eni"
+    "contact": "tel:+351308800218"
   },
   "treasury": {
     "kind": "NODE_WALLET",
@@ -33,5 +32,7 @@
     "open_world",
     "ugc_sandbox",
     "agent"
-  ]
+  ],
+  "operator_mode": "latent",
+  "commercial_active": false
 }

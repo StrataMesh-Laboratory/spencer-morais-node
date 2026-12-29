@@ -7,11 +7,11 @@ Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh
 | **Node ID** | `FOG-NODE-PT-SM-001` |
 | **Name** | Spencer-Morais Node (SMN) / Nó de Névoa Spencer-Morais |
 | **Locality** | Lisboa, Portugal (~38.7169, −9.1427) |
-| **Operator** | André Manuel Calhegas Morais · [AMCM ENI](https://github.com/amcmorais/amcm-eni) |
+| **Institutional operator** | ISM (institutional operator, latent; non-commercial project) |
 | **Laboratory** | [StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | **Protocol core** | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
 | **Portal** | https://node.spencer-morais.pt/ |
-| **ENI** | https://node.spencer-morais.pt/eni/ |
+| **Institutional contact** | Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218) |
 | **Status JSON** | https://node.spencer-morais.pt/status/status |
 | **Status live** | https://node.spencer-morais.pt/status/live |
 
@@ -40,4 +40,5 @@ This node runs **laboratory** infrastructure (`lab: true`). Not production mainn
 
 - Forum: https://stratamesh.discourse.group
 - Lab org: https://github.com/StrataMesh-Laboratory
-- Contact: geral@eni.calhegasmorais.pt
+- Public contact: Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218)
+- Non-commercial laboratory; no payment solicitation or legal person represented by ISM.

@@ -7,7 +7,7 @@
 | node_id | `FOG-NODE-PT-SM-001` |
 | name | Spencer-Morais Node (SMN) |
 | name_pt | Nó de Névoa Spencer-Morais |
-| operator | André Manuel Calhegas Morais |
+| institutional operator | ISM (institutional operator, latent; non-commercial project) |
 | location.label | Lisbon, Portugal |
 | location.locality_pt | Lisboa, Portugal |
 | lab | true |
