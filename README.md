@@ -15,9 +15,15 @@ The node is a reference implementation of the laboratory's distributed-ledger in
 | **Laboratory** | [StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | **Protocol core** | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
 | **Portal** | https://node.spencer-morais.pt/ |
+| **Previous designation** | Calhegas Morais Node (CMN), at calhegasmorais.pt |
 | **Institutional contact** | Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218) |
 | **Status JSON** | https://node.spencer-morais.pt/status/status |
 | **Status live** | https://node.spencer-morais.pt/status/live |
+
+## Previous designation
+
+The Calhegas Morais Node (CMN) and the Spencer-Morais Node (SMN) are one and the same node, which changed its name and domain. CMN is the legacy, extinct designation of this node; its current name is Spencer-Morais Node, served at <https://node.spencer-morais.pt/>. The SMN is the current node itself: it is not a portal or a mirror of the CMN, and no second node called CMN exists. The technical identifier `FOG-NODE-PT-CM-001` is kept for continuity and does not denote another node. The public identifier is PT-SM-001. Node pages on calhegasmorais.pt and its node subdomains redirect permanently (HTTP 301) to https://node.spencer-morais.pt/.
+
 
 ## What this repository is
 
