@@ -40,7 +40,8 @@ This node runs **laboratory** infrastructure (`lab: true`). Not production mainn
 
 ## Community
 
-- Forum: https://stratamesh.discourse.group
+- Public technical questions: [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues); design discussion: [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions).
+- Retired discussion archive: the former forum is historical only; it is not a current registration, contact or authority channel.
 - Lab org: https://github.com/StrataMesh-Laboratory
 - Public contact: Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218)
 - Non-commercial laboratory; no payment solicitation or legal person represented by ISM.
