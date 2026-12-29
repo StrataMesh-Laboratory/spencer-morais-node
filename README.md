@@ -11,7 +11,7 @@ Reference **Fog Node** for [StrataMesh Laboratory](https://github.com/StrataMesh
 | **Laboratory** | [StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | **Protocol core** | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
 | **Portal** | https://node.spencer-morais.pt/ |
-| **ENI** | https://eni.calhegasmorais.pt/ |
+| **ENI** | https://node.spencer-morais.pt/eni/ |
 | **Status JSON** | https://node.spencer-morais.pt/status/status |
 | **Status live** | https://node.spencer-morais.pt/status/live |
 
