@@ -6,8 +6,7 @@
 
 | Field | Value |
 |-------|--------|
-| public_id | `FOG-NODE-PT-SM-001` (PT-SM-001) |
-| node_id | `FOG-NODE-PT-CM-001` (persisted protocol identifier; historical designation, not a second or current public node) |
+| node_id | `FOG-NODE-PT-SM-001` (PT-SM-001) |
 | name | Spencer-Morais Node (SMN) |
 | name_pt | Nó de Névoa Spencer-Morais |
 | institutional operator | ISM (institutional operator, latent; non-commercial project) |
@@ -15,7 +14,7 @@
 | location.locality_pt | Lisboa, Portugal |
 | lab | true |
 
-The reference node formerly bore the Calhegas Morais designation. Its only current public designation and portal are Spencer-Morais Node and <https://node.spencer-morais.pt/>. Existing protocol records remain unchanged.
+The reference node formerly bore the Calhegas Morais designation. Its only current public designation and portal are Spencer-Morais Node and <https://node.spencer-morais.pt/>. The previous CM designation and identifier are legacy.
 
 ## Live pulse (authoritative at runtime)
 
