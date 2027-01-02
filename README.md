@@ -22,8 +22,10 @@ The node is a reference implementation of the laboratory's distributed-ledger in
 
 ## Previous designation
 
-The Calhegas Morais Node (CMN) and the Spencer-Morais Node (SMN) are one and the same node, which changed its name and domain. CMN is the legacy, extinct designation of this node; its current name is Spencer-Morais Node, served at <https://node.spencer-morais.pt/>. The SMN is the current node itself: it is not a portal or a mirror of the CMN, and no second node called CMN exists. The old identifier `FOG-NODE-PT-CM-001` is legacy and is not the current node identifier. The current identifier is `FOG-NODE-PT-SM-001` (PT-SM-001). Node pages on calhegasmorais.pt and its node subdomains redirect permanently (HTTP 301) to https://node.spencer-morais.pt/.
+The Calhegas Morais Node (CMN) and the Spencer-Morais Node (SMN) are one and the same node, which changed its name and domain. CMN is the legacy, extinct designation of this node; its current name is Spencer-Morais Node, served at <https://node.spencer-morais.pt/>. The SMN is the current node itself: it is not a portal or a mirror of the CMN, and no second node called CMN exists. The old CM identifier is superseded and is not the current node identifier. The current identifier is `FOG-NODE-PT-SM-001` (PT-SM-001). Node pages on calhegasmorais.pt and its node subdomains redirect permanently (HTTP 301) to https://node.spencer-morais.pt/.
 
+
+All previous CM node identity and endpoint statements are superseded by the [canonical SM identity record](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/REFERENCE-NODE-NOMENCLATURE.md). They are legacy, not current.
 
 ## What this repository is
 
