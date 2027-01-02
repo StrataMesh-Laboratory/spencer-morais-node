@@ -14,7 +14,7 @@
 | location.locality_pt | Lisboa, Portugal |
 | lab | true |
 
-The reference node formerly bore the Calhegas Morais designation. Its only current public designation and portal are Spencer-Morais Node and <https://node.spencer-morais.pt/>. The previous CM designation and identifier are legacy.
+The reference node formerly bore the Calhegas Morais designation. Its only current public designation and portal are Spencer-Morais Node and <https://node.spencer-morais.pt/>. The previous CM designation and identifier are superseded. All previous CM node identity and endpoint statements are superseded by the [canonical SM identity record](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/REFERENCE-NODE-NOMENCLATURE.md). They are legacy, not current.
 
 ## Live pulse (authoritative at runtime)
 
