@@ -8,7 +8,8 @@ The node is a reference implementation of the laboratory's distributed-ledger in
 
 | Field | Value |
 |-------|--------|
-| **Node ID** | `FOG-NODE-PT-CM-001` |
+| **Current public node ID** | `FOG-NODE-PT-SM-001` (PT-SM-001) |
+| **Persisted protocol identifier** | `FOG-NODE-PT-CM-001` (historical identifier retained solely for protocol continuity; not a current public designation) |
 | **Name** | Spencer-Morais Node (SMN) / Nó de Névoa Spencer-Morais |
 | **Locality** | Lisboa, Portugal (~38.7169, −9.1427) |
 | **Institutional operator** | ISM (institutional operator, latent; non-commercial project) |
@@ -22,7 +23,7 @@ The node is a reference implementation of the laboratory's distributed-ledger in
 
 ## Previous designation
 
-The Calhegas Morais Node (CMN) and the Spencer-Morais Node (SMN) are one and the same node, which changed its name and domain. CMN is the legacy, extinct designation of this node; its current name is Spencer-Morais Node, served at <https://node.spencer-morais.pt/>. The SMN is the current node itself: it is not a portal or a mirror of the CMN, and no second node called CMN exists. The technical identifier `FOG-NODE-PT-CM-001` is kept for continuity and does not denote another node. The public identifier is PT-SM-001. Node pages on calhegasmorais.pt and its node subdomains redirect permanently (HTTP 301) to https://node.spencer-morais.pt/.
+The Calhegas Morais Node (CMN) and the Spencer-Morais Node (SMN) are one and the same node, which changed its name and domain. CMN is the legacy, extinct designation of this node; its current name is Spencer-Morais Node, served at <https://node.spencer-morais.pt/>. The SMN is the current node itself: it is not a portal or a mirror of the CMN, and no second node called CMN exists. The technical identifier `FOG-NODE-PT-CM-001` is kept for continuity and does not denote another node. The current public identifier is `FOG-NODE-PT-SM-001` (PT-SM-001). Node pages on calhegasmorais.pt and its node subdomains redirect permanently (HTTP 301) to https://node.spencer-morais.pt/.
 
 
 ## What this repository is
